@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/pref_title_settings">
+        <SwitchPreference
+            android:title="@string/pref_title_recommendations"
+            android:key="@string/pref_key_recommendations"
+            android:defaultValue="true"/>
+    </PreferenceCategory>
+    <Preference
+        android:title="@string/pref_title_login"
+        android:key="@string/pref_key_login"/>
+</PreferenceScreen>

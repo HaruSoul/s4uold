@@ -1,0 +1,3 @@
+rootProject.name = 'S4U'
+
+include 'app'
